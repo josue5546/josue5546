@@ -1,4 +1,4 @@
-# Hello, I'm Josue!
+# Hello, I'm Josué!
 
 ### Business Analytics | AI & Data Science | Business Strategy
 
