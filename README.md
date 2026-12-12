@@ -53,6 +53,6 @@ Mon portfolio est disponible en français et en anglais.
 
 [Découvrir mon portfolio](https://josue5546.github.io/)
 
----
+----
 
 Thank you for taking the time to explore my profile and my work!
