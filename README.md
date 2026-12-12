@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hello, I'm Josue!
 
-<!--
-**josue5546/josue5546** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Business Analytics | AI & Data Science | Business Strategy
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have an academic background in Business & Management and a Master's degree in Artificial Intelligence & Data Science.
+
+I'm interested in understanding how businesses operate, identifying opportunities for improvement and using data and technology to support better decision-making.
+
+Through my independent projects, I put my academic knowledge into practice by exploring business challenges across different industries, developing analytical solutions and continuously improving my skills.
+
+## Explore My Work
+
+- [My Portfolio Website — English | Français](https://josue5546.github.io/)
+- [My Business & Data Analytics Projects](https://github.com/josue5546/Josue-Portfolio)
+
+## Technical & Analytical Skills
+
+| Area | Skills |
+|---|---|
+| Business Analysis | Problem-solving, KPI development, business recommendations |
+| Data Analytics | Excel, Power Query, SQL, MySQL |
+| Programming | Python, Pandas, NumPy |
+| Business Intelligence | Power BI, DAX, data visualisation |
+| Statistical Analysis | Hypothesis testing, regression analysis |
+| Artificial Intelligence | Machine learning, predictive modelling, generative AI |
+| Communication | Analytical reports, presentations, data storytelling |
+
+## Areas of Interest
+
+- Business & Data Analytics
+- Artificial Intelligence
+- Business Intelligence
+- Strategy & Consulting
+- Operational Performance
+- Digital Transformation
+- Financial Analytics
+
+## A Little More About Me
+
+I'm naturally curious, adaptable and enjoy learning new things. What interests me most about working with data is not just the technical side, but understanding what the results mean for a business and how they can be used to make practical improvements.
+
+I'm currently looking for opportunities where I can apply my skills, contribute to meaningful projects and continue developing professionally.
+
+## Bienvenue sur mon profil !
+
+Diplômé en gestion et management des entreprises, ainsi qu'en intelligence artificielle et science des données, je m'intéresse particulièrement à l'analyse de données, à la compréhension des enjeux métier et à l'aide à la décision.
+
+Je suis actuellement à la recherche d'opportunités professionnelles qui me permettront de mettre en pratique mes compétences, de contribuer à des projets concrets et de continuer à apprendre.
+
+Mon portfolio est disponible en français et en anglais.
+
+[Découvrir mon portfolio](https://josue5546.github.io/)
+
+---
+
+Thank you for taking the time to explore my profile and my work!
