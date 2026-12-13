@@ -10,6 +10,16 @@ I'm interested in understanding how businesses operate, identifying opportunitie
 
 Through my independent projects, I put my academic knowledge into practice by exploring business challenges across different industries, developing analytical solutions and continuously improving my skills.
 
+## 💼 Open to Work | Ouvert aux opportunités professionnelles
+
+I'm currently open to junior opportunities in Business Analysis, Data Analytics, Business Intelligence, Artificial Intelligence and Consulting in France.
+
+**Available for CDI, CDD and freelance opportunities.**
+
+Je suis actuellement à la recherche d'opportunités professionnelles dans les domaines de l'analyse métier, de l'analyse de données, de la Business Intelligence, de l'intelligence artificielle et du conseil en France.
+
+**Disponible pour des opportunités en CDI, CDD et freelance.**
+
 ## Explore My Work
 
 - [My Portfolio Website — English | Français](https://josue5546.github.io/)
@@ -17,8 +27,8 @@ Through my independent projects, I put my academic knowledge into practice by ex
 
 ## Technical & Analytical Skills
 
-| Area | Skills |
-|---|---|
+| **Area** | **Skills** |
+| --- | --- |
 | Business Analysis | Problem-solving, KPI development, business recommendations |
 | Data Analytics | Excel, Power Query, SQL, MySQL |
 | Programming | Python, Pandas, NumPy |
@@ -41,18 +51,14 @@ Through my independent projects, I put my academic knowledge into practice by ex
 
 I'm naturally curious, adaptable and enjoy learning new things. What interests me most about working with data is not just the technical side, but understanding what the results mean for a business and how they can be used to make practical improvements.
 
-I'm currently looking for opportunities where I can apply my skills, contribute to meaningful projects and continue developing professionally.
-
 ## Bienvenue sur mon profil !
 
 Diplômé en gestion et management des entreprises, ainsi qu'en intelligence artificielle et science des données, je m'intéresse particulièrement à l'analyse de données, à la compréhension des enjeux métier et à l'aide à la décision.
-
-Je suis actuellement à la recherche d'opportunités professionnelles qui me permettront de mettre en pratique mes compétences, de contribuer à des projets concrets et de continuer à apprendre.
 
 Mon portfolio est disponible en français et en anglais.
 
 [Découvrir mon portfolio](https://josue5546.github.io/)
 
-----
+---
 
 Thank you for taking the time to explore my profile and my work!
